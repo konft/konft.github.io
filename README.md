@@ -1,1 +1,1 @@
-# konft.github.io
+# copyconfig.github.io
